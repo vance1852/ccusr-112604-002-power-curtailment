@@ -4,6 +4,8 @@
 node_modules/
 .venv/
 venv/
+.peakdesk-state.json
+desk.json
 dist/
 build/
 coverage/

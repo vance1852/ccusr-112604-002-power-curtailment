@@ -1,0 +1,68 @@
+{
+  "feeders": [
+    {
+      "feeder": "F-A",
+      "normal_kw": 92,
+      "racks": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "feeder": "F-B",
+      "normal_kw": 45,
+      "racks": [
+        "R3"
+      ]
+    }
+  ],
+  "metering": {
+    "slot_seconds": 10,
+    "slots": "all",
+    "meters": {
+      "R1": "m1",
+      "R2": "m2",
+      "R3": "m3"
+    }
+  },
+  "work": [
+    {
+      "job": "live-a",
+      "rack": "R1",
+      "fallback_group": "captions",
+      "power_kw": 14,
+      "class": "live"
+    },
+    {
+      "job": "live-b",
+      "rack": "R2",
+      "fallback_group": "captions",
+      "power_kw": 13,
+      "class": "live"
+    },
+    {
+      "job": "daily",
+      "rack": "R1",
+      "power_kw": 33,
+      "checkpoint_seconds": 12,
+      "startup_kw": 44,
+      "max_wait": 50
+    },
+    {
+      "job": "index",
+      "rack": "R2",
+      "power_kw": 25,
+      "checkpoint_seconds": 4,
+      "startup_kw": 40,
+      "max_wait": 80
+    },
+    {
+      "job": "evening",
+      "rack": "R2",
+      "power_kw": 20,
+      "checkpoint_seconds": 18,
+      "startup_kw": 32,
+      "max_wait": 45
+    }
+  ]
+}

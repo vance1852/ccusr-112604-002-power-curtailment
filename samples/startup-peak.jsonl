@@ -1,0 +1,10 @@
+{"at": 1, "kind": "cap", "notice": "z2", "feeder": "F-A", "start": 10, "end": 30, "kw": 65}
+{"at": 2, "kind": "freeze_requested", "job": "index", "command": "run2"}
+{"at": 5, "kind": "checkpoint", "job": "index", "command": "run2", "position": 50, "valid": true}
+{"at": 6, "kind": "power_receipt", "job": "index", "command": "run2", "state": "suspended"}
+{"at": 21, "kind": "sample", "meter": "m1", "start": 10, "end": 20, "rev": 1, "kw": 36}
+{"at": 22, "kind": "sample", "meter": "m2", "start": 10, "end": 20, "rev": 1, "kw": 27}
+{"at": 30, "kind": "restore_requested", "job": "index"}
+{"at": 31, "kind": "cap", "notice": "z3", "feeder": "F-A", "start": 40, "end": 70, "kw": 70}
+{"at": 33, "kind": "restore_requested", "job": "evening"}
+{"at": 40, "kind": "power_receipt", "job": "index", "command": "up2", "state": "starting"}

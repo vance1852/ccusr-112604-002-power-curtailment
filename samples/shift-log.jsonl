@@ -7,6 +7,7 @@
 {"at": 41, "kind": "sample", "meter": "m2", "start": 20, "end": 30, "rev": 1, "kw": 28}
 {"at": 42, "kind": "sample", "meter": "m1", "start": 30, "end": 40, "rev": 1, "kw": 18}
 {"at": 44, "kind": "sample", "meter": "m2", "start": 30, "end": 40, "rev": 1, "kw": 31}
+{"at": 47, "kind": "work_result", "job": "index", "delivery": "index-01", "state": "committed"}
 {"at": 51, "kind": "restore_requested", "job": "daily"}
 {"at": 52, "kind": "cap", "notice": "p2", "feeder": "F-A", "start": 55, "end": 75, "kw": 55}
 {"at": 54, "kind": "checkpoint", "job": "daily", "command": "s1", "position": 111, "valid": false}

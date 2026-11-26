@@ -15,7 +15,7 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(set(load_inventory(self.root)), {'feeders', 'metering', 'work'})
         names = ["shift-log.jsonl", "startup-peak.jsonl"]
         primary, alternate = [list(load_timeline(self.root / name)) for name in names]
-        self.assertEqual(len(primary), 13)
+        self.assertEqual(len(primary), 14)
         self.assertEqual(len(alternate), 10)
         self.assertNotEqual(primary, alternate)
 
